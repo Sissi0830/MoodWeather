@@ -5,8 +5,8 @@ export const WEEK_DATA = [
     day: "Monday",
     weather: "Thunderstorm",
     mood: "Depressed",
-    primary: "#5A6D89",
-    accent: "#2D3544",
+    primary: "#8ea6caff",
+    accent: "#5d6e8dff",
     video: "/videos/monday.webm",
     temp: 18
   },
@@ -15,8 +15,8 @@ export const WEEK_DATA = [
     day: "Tuesday",
     weather: "Cloudy",
     mood: "Tired",
-    primary: "#6A5C7A",
-    accent: "#3A3340",
+    primary: "#d7cee1ff",
+    accent: "#715f80ff",
     video: "/videos/tuesday.webm",
     temp: 20
   },
@@ -25,7 +25,7 @@ export const WEEK_DATA = [
     day: "Wednesday",
     weather: "Hot",
     mood: "Angry",
-    primary: "#E45A2B",
+    primary: "#ed7b42ff",
     accent: "#8B1D00",
     video: "/videos/wednesday.webm",
     temp: 33
@@ -65,7 +65,7 @@ export const WEEK_DATA = [
     day: "Sunday",
     weather: "Storm (excited)",
     mood: "Excited",
-    primary: "#1A1A1A",
+    primary: "#d1d1d1ff",
     accent: "#C8A951",
     video: "/videos/sunday.webm",
     temp: 19
